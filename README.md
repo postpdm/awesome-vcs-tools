@@ -26,6 +26,10 @@ Please, contribute!
 * [Git Extensions](http://gitextensions.github.io/) - Windows Explorer extension.
 * [Legit](http://www.git-legit.org/) - command-line interface for Git, optimized for workflow simplicity.
 
+### Visualization
+
+* [Gitropolis](https://github.com/Feynman-13/gitropolis) - Zero-dependency CLI and browser app that turns any Git repository into an offline, interactive isometric city HTML with a commit timeline, traffic and contributor landmarks.
+
 ### Client extensions
 
 * [gitty](https://github.com/Omibranch/gitty) - Single-binary Go CLI that replaces `git add + git commit + git push` with one command: `gitty up`.
